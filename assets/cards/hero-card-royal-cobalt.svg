@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="Daniel García Rojas — DGRcodex · Sambalab (Royal Cobalt)">
+  <defs>
+    <linearGradient id="bgCobalt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B162C"/>
+      <stop offset="100%" stop-color="#132344"/>
+    </linearGradient>
+    <pattern id="gridCobalt" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#F8FAFC" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClipCobalt">
+      <rect x="0" y="0" width="960" height="320" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipCobalt)">
+    <!-- Base & Cobalt architectural grid -->
+    <rect width="960" height="320" fill="url(#bgCobalt)"/>
+    <rect width="960" height="320" fill="url(#gridCobalt)"/>
+
+    <!-- Left Swiss Dual Accent Bar (72% Orange / 28% Sky Cyan) -->
+    <rect x="0" y="0" width="12" height="230.4" fill="#FF6231"/>
+    <rect x="0" y="230.4" width="12" height="89.6" fill="#38BDF8"/>
+
+    <!-- Top-Left Brand Lockup -->
+    <text x="52" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="900" letter-spacing="-1">
+      <tspan fill="#F8FAFC">DGR</tspan><tspan fill="#FF6231">CODEX</tspan>
+    </text>
+    <text x="54" y="99" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2.2" fill="#38BDF8">▪  CODIGO ERGO SUM</text>
+
+    <!-- Middle Block: Name & Title -->
+    <text x="52" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#F8FAFC">Daniel García Rojas</text>
+    <text x="52" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#94A3B8">Senior Full-Stack, Cloud &amp; AI Systems Engineer  ·  Founder @ Sambalab</text>
+
+    <!-- Hairline Divider + Accent Rule -->
+    <rect x="52" y="196" width="602" height="1.5" fill="#1E3A5F"/>
+    <rect x="52" y="195.2" width="72" height="3" fill="#FF6231"/>
+
+    <!-- Bottom 2-Column Metadata Grid (No Phone Number) -->
+    <text x="52" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#FF6231">WEB</text>
+    <text x="52" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="600" fill="#F8FAFC">dgrcodex.xyz</text>
+
+    <text x="52" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#38BDF8">STUDIO</text>
+    <text x="52" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="600" fill="#F8FAFC">sambalab.pro</text>
+
+    <text x="346" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#FF6231">EMAIL</text>
+    <text x="346" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="600" fill="#F8FAFC">dgr@sambalab.pro</text>
+
+    <text x="346" y="274" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#38BDF8">LINKEDIN</text>
+    <text x="346" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="600" fill="#F8FAFC">linkedin.com/in/dgrcodex</text>
+
+    <!-- Right Hero Zone: Sambalab #78 Poligonal 45° Frame -->
+    <rect x="698" y="34" width="218" height="252" rx="14" fill="#0F2040" stroke="#1E3A5F" stroke-width="1.5"/>
+    <rect x="720" y="54" width="174" height="174" rx="22" fill="#0B162C" stroke="#1E3A5F" stroke-width="1.5"/>
+    <g transform="translate(732 66) scale(1.5)">
+      <polygon fill="#FF6231" points="35,66 65,66 75,76 75,88 25,88 25,76"/>
+      <polygon fill="#FF6231" points="37,18.5 63,18.5 71,26.5 68,54 57,68 43,68 32,54 29,26.5"/>
+      <polygon fill="#FF6231" points="30,24 21,29 15.5,41 16.5,56 23,62 28.5,56.5 31,42"/>
+      <polygon fill="#FF6231" points="70,24 79,29 84.5,41 83.5,56 77,62 71.5,56.5 69,42"/>
+      <line x1="25" y1="31" x2="21.5" y2="55" stroke="#0B162C" stroke-width="1.3" opacity="0.32"/>
+      <line x1="75" y1="31" x2="78.5" y2="55" stroke="#0B162C" stroke-width="1.3" opacity="0.32"/>
+      <polygon fill="#0B162C" stroke="#38BDF8" stroke-width="3.2" points="25,31.5 75,31.5 79,35.5 79,45 74,49 55,49 50,44 45,49 26,49 21,45 21,35.5"/>
+      <path fill="none" stroke="#38BDF8" stroke-width="3.1" stroke-linecap="square" stroke-linejoin="miter" d="M 31.5 36.2 L 38.5 40.2 L 31.5 44.2"/>
+      <rect x="57" y="42" width="11.5" height="3.1" fill="#38BDF8"/>
+      <polygon fill="#0B162C" points="43.5,55 56.5,55 50,62.5"/>
+      <path fill="none" stroke="#38BDF8" stroke-width="3.8" stroke-linecap="round" d="M 34 70.5 Q 50 75 66 70.5"/>
+      <path fill="#0B162C" stroke="#38BDF8" stroke-width="2.1" d="M 44 71.5 H 52.8 L 56 74.7 V 82.5 H 44 Z"/>
+      <rect x="47.8" y="75.6" width="4.4" height="4.1" fill="#FF6231"/>
+      <path fill="none" stroke="#38BDF8" stroke-width="6.5" stroke-linejoin="miter" d="M 10 10 H 68 L 90 32 V 90 H 10 Z"/>
+      <g transform="translate(20 82.5)">
+        <polygon fill="#FF6231" stroke="#0B162C" stroke-width="2.4" stroke-linejoin="miter" points="3.5,0 14.5,0 17.5,3 17.5,10.5 15.5,12 12.2,12 11.5,10 10.8,12.5 7.2,12.5 6.5,10 5.8,12 2.5,12 0.5,10.5 0.5,3"/>
+        <line x1="6.3" y1="5.5" x2="6.3" y2="10.2" stroke="#0B162C" stroke-width="1.9" stroke-linecap="square"/>
+        <line x1="11.7" y1="5.5" x2="11.7" y2="10.2" stroke="#0B162C" stroke-width="1.9" stroke-linecap="square"/>
+      </g>
+      <g transform="translate(62 82.5)">
+        <polygon fill="#FF6231" stroke="#0B162C" stroke-width="2.4" stroke-linejoin="miter" points="3.5,0 14.5,0 17.5,3 17.5,10.5 15.5,12 12.2,12 11.5,10 10.8,12.5 7.2,12.5 6.5,10 5.8,12 2.5,12 0.5,10.5 0.5,3"/>
+        <line x1="6.3" y1="5.5" x2="6.3" y2="10.2" stroke="#0B162C" stroke-width="1.9" stroke-linecap="square"/>
+        <line x1="11.7" y1="5.5" x2="11.7" y2="10.2" stroke="#0B162C" stroke-width="1.9" stroke-linecap="square"/>
+      </g>
+    </g>
+    <text x="807" y="253" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#F8FAFC">SAMBALAB · MARK #78</text>
+    <text x="807" y="270" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#38BDF8">ROYAL COBALT EDITION</text>
+  </g>
+
+  <!-- Outer Card Border -->
+  <rect x="0.75" y="0.75" width="958.5" height="318.5" rx="15.5" fill="none" stroke="#1E3A5F" stroke-width="1.5"/>
+</svg>

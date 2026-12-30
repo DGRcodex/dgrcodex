@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-145.29 -86.40 1758.10 652.80" width="1758" height="653" fill="none">
+  <rect x="-140.72" y="-81.83" width="1748.96" height="643.66" rx="91.39" fill="#0B162C" stroke="#1E3A5F" stroke-width="9.14"/>
+  <title>El Oráculo de Babel · logotipo-horizontal · dorado</title>
+
+<g transform="translate(40,40)">
+  <g transform="translate(0,0) scale(0.78125)" fill="none" stroke-linejoin="round">
+  <circle cx="256" cy="256" r="216" stroke="#D4AF37" stroke-width="3"/>
+  <circle cx="256" cy="256" r="201" stroke="#A88C48" stroke-width="1.6" stroke-dasharray="5 7"/>
+  <circle cx="256" cy="55" r="6" fill="#D4AF37"/><circle cx="457" cy="256" r="6" fill="#D4AF37"/><circle cx="256" cy="457" r="6" fill="#D4AF37"/><circle cx="55" cy="256" r="6" fill="#D4AF37"/>
+  <path d="M256 66 L446 256 L256 446 L66 256 Z" stroke="#D4AF37" stroke-width="3"/>
+  <rect x="120" y="120" width="272" height="272" rx="6" stroke="#D4AF37" stroke-width="3"/>
+  <circle cx="256" cy="256" r="108" stroke="#D4AF37" stroke-width="4.5"/>
+  <path d="M176 256 C206 214 306 214 336 256 C306 298 206 298 176 256 Z" stroke="#D4AF37" stroke-width="4.5"/>
+  <circle cx="256" cy="256" r="19" stroke="#D4AF37" stroke-width="15"/>
+</g>
+  <text x="468" y="190.65" font-family="'Playfair Display', Georgia, serif" font-weight="600" font-size="72" letter-spacing="5.76" fill="#E8E1D4">EL ORÁCULO DE BABEL</text>
+  <rect x="468" y="220.65" width="919.53" height="2.2" fill="#A88C48"/>
+  <text x="468" y="269.93" font-family="'Geist Mono', 'SFMono-Regular', Menlo, monospace" font-weight="400" font-size="28" letter-spacing="16.63" fill="#A88C48">ASTROLOGÍA · I CHING · TAROT</text>
+</g>
+</svg>

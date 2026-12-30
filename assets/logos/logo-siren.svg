@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-99.00 -46.80 1198.00 353.60" width="1198" height="354" fill="none">
+  <rect x="-96.53" y="-44.32" width="1193.05" height="348.65" rx="49.5" fill="#0B162C" stroke="#1E3A5F" stroke-width="4.95"/>
+  <defs>
+    <linearGradient id="sirenCyanGradH" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="sirenCopperGradH" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B45309" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Isotipo Izquierda (Escala reducida a 200x200 centrado verticalmente) -->
+  <g transform="translate(30, 30) scale(0.39)">
+    <polygon points="256,36 448,146 448,366 256,476 64,366 64,146" 
+             fill="none" stroke="url(#sirenCyanGradH)" stroke-width="12" stroke-linejoin="round" />
+    <path d="M 140,200 A 136,136 0 0,1 372,200" 
+          fill="none" stroke="url(#sirenCyanGradH)" stroke-width="14" stroke-linecap="round" opacity="0.5" />
+    <path d="M 372,312 A 136,136 0 0,1 140,312" 
+          fill="none" stroke="url(#sirenCopperGradH)" stroke-width="14" stroke-linecap="round" opacity="0.5" />
+    <polygon points="256,190 322,256 256,322 190,256" fill="url(#sirenCyanGradH)" />
+    <polygon points="256,216 296,256 256,296 216,256" fill="#0F172A" />
+    <circle cx="256" cy="256" r="14" fill="url(#sirenCopperGradH)" />
+  </g>
+
+  <!-- Tipografía SIREN MG -->
+  <text x="260" y="145" font-family="'Inter', 'Montserrat', -apple-system, sans-serif" font-size="105" font-weight="900" letter-spacing="-0.03em" fill="#0EA5E9">
+    SIREN
+  </text>
+  <text x="605" y="145" font-family="'Inter', 'Montserrat', -apple-system, sans-serif" font-size="105" font-weight="900" letter-spacing="-0.03em" fill="#F8FAFC">
+    MG
+  </text>
+
+  <!-- Subtítulo Descriptor Doctrinal -->
+  <text x="265" y="195" font-family="'Inter', -apple-system, sans-serif" font-size="24" font-weight="700" letter-spacing="0.28em" fill="#94A3B8">
+    COCKPIT DE GOBERNANZA ESTRATÉGICA
+  </text>
+  <text x="265" y="225" font-family="'JetBrains Mono', 'Geist Mono', monospace" font-size="15" font-weight="500" letter-spacing="0.15em" fill="#D97706">
+    DIRECCIÓN FRACCIONAL · CAPTURA DE EBITDA
+  </text>
+</svg>

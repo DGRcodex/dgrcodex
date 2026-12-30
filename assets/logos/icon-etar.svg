@@ -1,0 +1,20 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" fill="#1c1917"/>
+  
+  <!-- Grid Layout: 2x2. Tight Locking. -->
+  
+  <!-- E (Top Left) -->
+  <path d="M60 60H240V110H140V190H220V240H140V320H240V370H60V60Z" fill="#e7e5e4"/>
+  
+  <!-- T (Top Right - Interlocked) -->
+  <path d="M260 60H460V110H385V240H335V110H260V60Z" fill="#e7e5e4"/>
+  
+  <!-- A (Bottom Left - The "Voluntad" Accent) -->
+  <path d="M60 450L150 210H200L290 450H240L225 400H125L110 450H60ZM175 270H177L140 370H210L175 270Z" fill="#d97706"/>
+  
+  <!-- R (Bottom Right) -->
+  <path d="M310 210H390C430 210 450 230 450 260C450 290 430 310 390 310H360V450H310V210ZM360 260V290H390C400 290 400 285 400 275C400 265 400 260 390 260H360Z" fill="#d6d3d1"/>
+  <!-- R Leg (Dynamic Swoosh) -->
+  <path d="M390 310L460 450H400L350 330H390V310Z" fill="#d6d3d1"/>
+
+</svg>

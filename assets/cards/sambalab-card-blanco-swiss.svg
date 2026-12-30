@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 176" width="960" height="176" role="img" aria-label="Sambalab — Product Studio &amp; Software Engineering Factory (Blanco Swiss)">
+  <defs>
+    <linearGradient id="sBgSwiss" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <pattern id="sGridSwiss" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#0F172A" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="sClipSwiss">
+      <rect x="0" y="0" width="960" height="176" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#sClipSwiss)">
+    <rect width="960" height="176" fill="url(#sBgSwiss)"/>
+    <rect width="960" height="176" fill="url(#sGridSwiss)"/>
+
+    <!-- Left Swiss Dual Accent Bar -->
+    <rect x="0" y="0" width="10" height="126.7" fill="#FF6231"/>
+    <rect x="0" y="126.7" width="10" height="49.3" fill="#00B8CC"/>
+
+    <!-- Provisional Sambalab #78 Mark -->
+    <rect x="38" y="34" width="108" height="108" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <g transform="translate(46 42) scale(0.92)">
+      <polygon fill="#FF6231" points="35,66 65,66 75,76 75,88 25,88 25,76"/>
+      <polygon fill="#FF6231" points="37,18.5 63,18.5 71,26.5 68,54 57,68 43,68 32,54 29,26.5"/>
+      <polygon fill="#FF6231" points="30,24 21,29 15.5,41 16.5,56 23,62 28.5,56.5 31,42"/>
+      <polygon fill="#FF6231" points="70,24 79,29 84.5,41 83.5,56 77,62 71.5,56.5 69,42"/>
+      <line x1="25" y1="31" x2="21.5" y2="55" stroke="#0F172A" stroke-width="1.3" opacity="0.28"/>
+      <line x1="75" y1="31" x2="78.5" y2="55" stroke="#0F172A" stroke-width="1.3" opacity="0.28"/>
+      <polygon fill="#0F172A" stroke="#00B8CC" stroke-width="3.2" points="25,31.5 75,31.5 79,35.5 79,45 74,49 55,49 50,44 45,49 26,49 21,45 21,35.5"/>
+      <path fill="none" stroke="#00E5FF" stroke-width="3.1" stroke-linecap="square" stroke-linejoin="miter" d="M 31.5 36.2 L 38.5 40.2 L 31.5 44.2"/>
+      <rect x="57" y="42" width="11.5" height="3.1" fill="#00E5FF"/>
+      <polygon fill="#0F172A" points="43.5,55 56.5,55 50,62.5"/>
+      <path fill="none" stroke="#00B8CC" stroke-width="3.8" stroke-linecap="round" d="M 34 70.5 Q 50 75 66 70.5"/>
+      <path fill="#0F172A" stroke="#00B8CC" stroke-width="2.1" d="M 44 71.5 H 52.8 L 56 74.7 V 82.5 H 44 Z"/>
+      <rect x="47.8" y="75.6" width="4.4" height="4.1" fill="#FF6231"/>
+      <path fill="none" stroke="#00B8CC" stroke-width="6.5" stroke-linejoin="miter" d="M 10 10 H 68 L 90 32 V 90 H 10 Z"/>
+      <g transform="translate(20 82.5)">
+        <polygon fill="#FF6231" stroke="#0F172A" stroke-width="2.4" stroke-linejoin="miter" points="3.5,0 14.5,0 17.5,3 17.5,10.5 15.5,12 12.2,12 11.5,10 10.8,12.5 7.2,12.5 6.5,10 5.8,12 2.5,12 0.5,10.5 0.5,3"/>
+        <line x1="6.3" y1="5.5" x2="6.3" y2="10.2" stroke="#0F172A" stroke-width="1.9" stroke-linecap="square"/>
+        <line x1="11.7" y1="5.5" x2="11.7" y2="10.2" stroke="#0F172A" stroke-width="1.9" stroke-linecap="square"/>
+      </g>
+      <g transform="translate(62 82.5)">
+        <polygon fill="#FF6231" stroke="#0F172A" stroke-width="2.4" stroke-linejoin="miter" points="3.5,0 14.5,0 17.5,3 17.5,10.5 15.5,12 12.2,12 11.5,10 10.8,12.5 7.2,12.5 6.5,10 5.8,12 2.5,12 0.5,10.5 0.5,3"/>
+        <line x1="6.3" y1="5.5" x2="6.3" y2="10.2" stroke="#0F172A" stroke-width="1.9" stroke-linecap="square"/>
+        <line x1="11.7" y1="5.5" x2="11.7" y2="10.2" stroke="#0F172A" stroke-width="1.9" stroke-linecap="square"/>
+      </g>
+    </g>
+
+    <!-- Studio Wordmark & Tagline -->
+    <text x="178" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="-0.8">
+      <tspan fill="#0F172A">SAMBA</tspan><tspan fill="#FF6231">LAB</tspan>
+    </text>
+    <text x="180" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#475569">Product Studio &amp; Software Engineering Factory</text>
+
+    <!-- Capability Pills -->
+    <rect x="180" y="114" width="154" height="28" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="257" y="132" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">Cloud &amp; AI Systems</text>
+
+    <rect x="344" y="114" width="174" height="28" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+    <text x="431" y="132" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0F172A">Full-Stack Platforms</text>
+
+    <rect x="528" y="114" width="136" height="28" rx="6" fill="#FFFFFF" stroke="#00B8CC" stroke-width="1.2"/>
+    <text x="596" y="132" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#008394">Open Dev Tools</text>
+
+    <!-- Right-Aligned CTA -->
+    <rect x="748" y="64" width="172" height="48" rx="10" fill="#0F172A"/>
+    <text x="834" y="93" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#FFFFFF">sambalab.pro →</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="958.5" height="174.5" rx="13.5" fill="none" stroke="#E2E8F0" stroke-width="1.5"/>
+</svg>
